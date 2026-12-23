@@ -1,5 +1,7 @@
 # PhishGuard
+
 PhishGuard is a privacy-first Chrome/Edge Manifest V3 extension that analyzes ordinary HTTP(S) pages for phishing indicators. It combines URL heuristics, page and form inspection, and observed cross-site redirects. Scanning is performed locally; PhishGuard does not send browsing data to a server and does not block navigation.
+
 > **Prototype notice:** PhishGuard is a heuristic project, not a safe-browsing service. A high score is a warning to investigate, not proof of phishing; a low score does not prove a site is safe.
 
 ## Features
@@ -64,6 +66,38 @@ Score levels: **low** below 30, **medium** from 30 to 59, and **high** at 60 or 
 - `chrome.storage.session`: active-tab reports and redirect trails; cleared as tabs close or the browser session ends.
 - `chrome.storage.local`: trusted exact hostnames and up to 100 high-risk detections; retained until the user clears browser extension data or clears the history.
 - IOC exports contain full URLs and may include query parameters. Review them before sharing. They are only copied/downloaded when the user explicitly chooses an export action.
+
+## Install in Chrome or Edge
+
+1. Use Chrome 102+ or a compatible Chromium-based Edge version.
+2. Open `chrome://extensions` or `edge://extensions` and enable **Developer mode**.
+3. Select **Load unpacked** and choose this project directory.
+4. Open an HTTP(S) page and click the PhishGuard toolbar icon. Refresh tabs that were already open when the extension was installed or reloaded.
+5. To use the link inspector, right-click a link and choose **Inspect link with PhishGuard**.
+
+The manifest requests `tabs`, `webNavigation`, `storage`, `contextMenus`, and `clipboardWrite` permissions, plus host access to HTTP(S) pages. Browser permission prompts are expected.
+
+## Publish the source on GitHub
+
+PhishGuard is a browser extension, not a website or server. GitHub can host the source code and run its tests, but it does not install or publish the extension to users automatically. To publish this project:
+
+1. Create an empty repository on GitHub. Do not initialize it with a README, license, or `.gitignore` because those files are already in this project.
+2. From this project directory, initialize Git and push the source:
+
+   ```sh
+   git init
+   git add .
+   git commit -m "Initial PhishGuard release"
+   git branch -M main
+   git remote add origin https://github.com/<YOUR-USERNAME>/PhishGuard.git
+   git push -u origin main
+   ```
+
+3. GitHub Actions runs `npm test` on pushes and pull requests using Node.js 20. Check the **Actions** tab to confirm the workflow passes.
+4. To share an installable source bundle, attach the project ZIP to a GitHub Release. Users can also download the repository source archive, extract it, and follow the local installation steps above.
+
+For Chrome Web Store distribution, follow the store's submission process separately; uploading this repository or its ZIP to GitHub does not publish it to the store.
+
 ## Development and tests
 
 Requires Node.js 18 or newer. No third-party npm packages are required. The GitHub Actions workflow runs the tests on Node.js 20.

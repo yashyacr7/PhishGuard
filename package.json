@@ -1,0 +1,9 @@
+{
+  "name": "phishguard-extension",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Privacy-first browser extension for real-time phishing signals",
+  "scripts": {
+    "test": "node --test"
+  }
+}

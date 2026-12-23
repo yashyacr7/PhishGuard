@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>PhishGuard</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="panel">
+      <header class="topbar">
+        <div class="brand-mark" aria-hidden="true">P</div>
+        <div>
+          <p class="eyebrow">REAL-TIME PROTECTION</p>
+          <h1>PhishGuard</h1>
+        </div>
+        <span class="live"><i></i> LOCAL SCAN</span>
+      </header>
+
+      <section id="status-card" class="status-card" aria-live="polite">
+        <div class="status-top">
+          <div>
+            <p class="eyebrow">CURRENT PAGE</p>
+            <h2 id="site-name">Checking this page…</h2>
+          </div>
+          <div id="score-ring" class="score-ring"><span id="score">—</span></div>
+        </div>
+        <p id="status-message" class="status-message">Analyzing domain and page signals</p>
+        <div class="meter"><span id="meter-fill"></span></div>
+        <div class="meter-labels"><span>LOW RISK</span><span>HIGH RISK</span></div>
+      </section>
+
+      <section class="actions">
+        <button id="trust-site" type="button" disabled>Trust this site</button>
+        <button id="copy-report" type="button" disabled>Copy IOC JSON</button>
+        <button id="download-report" type="button" disabled>Download IOC JSON</button>
+      </section>
+      <p id="action-message" class="muted" aria-live="polite"></p>
+
+      <section class="section">
+        <div class="section-heading">
+          <h3>Detection signals</h3>
+          <span id="finding-count" class="count">0</span>
+        </div>
+        <div id="findings" class="findings"></div>
+      </section>
+
+      <section class="section redirect-section">
+        <div class="section-heading">
+          <h3>Redirect trail</h3>
+          <span id="redirect-count" class="muted">0 hops</span>
+        </div>
+        <div id="redirects" class="redirects"></div>
+      </section>
+
+      <section class="section history-section">
+        <div class="section-heading">
+          <h3>Recent high-risk detections</h3>
+          <div class="history-actions">
+            <button id="view-history" class="text-button" type="button">View all</button>
+            <button id="clear-history" class="text-button" type="button">Clear</button>
+          </div>
+        </div>
+        <div id="history" class="history"></div>
+      </section>
+
+      <footer>
+        <span>🔒 Scanned on your device. No browsing data is sent.</span>
+        <span class="version">PHISHGUARD · V1.0</span>
+      </footer>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

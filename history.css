@@ -1,0 +1,14 @@
+.history-header { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+button {
+  border: 1px solid #34394a; border-radius: 8px; padding: 9px 12px;
+  background: #1b202b; color: #d7dbea; font: 600 12px system-ui; cursor: pointer;
+}
+.record-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.record-time { color: #9297a8; font-size: 12px; }
+.record-url { overflow-wrap: anywhere; color: #c5c9d6; font-size: 12px; }
+.record-rule { padding: 8px 10px; border: 1px solid #303342; border-radius: 8px; }
+.record-rule + .record-rule { margin-top: 6px; }
+.record-rule strong { display: flex; justify-content: space-between; gap: 12px; }
+.record-rule span { color: #f0c77e; white-space: nowrap; }
+.record-rule p { margin: 3px 0 0; color: #aeb3c3; font-size: 12px; }
+.empty { padding: 14px; border: 1px solid #303342; border-radius: 9px; color: #aeb3c3; }

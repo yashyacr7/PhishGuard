@@ -1,0 +1,24 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-width: 320px;
+  color: #eef0f7;
+  background: #10121a;
+  font: 14px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+main { width: min(760px, calc(100% - 32px)); margin: 36px auto; }
+header { margin-bottom: 22px; }
+.eyebrow { margin: 0; color: #8edbc3; font-size: 10px; font-weight: 750; letter-spacing: 1.2px; }
+h1 { margin: 4px 0; font-size: 25px; }
+.card { margin-top: 14px; padding: 18px; border: 1px solid #292d3b; border-radius: 12px; background: #191c26; }
+h2 { display: flex; justify-content: space-between; gap: 12px; margin: 0 0 10px; font-size: 15px; }
+.url { overflow-wrap: anywhere; color: #e8eaf2; }
+.muted, .note { color: #969bad; font-size: 12px; }
+.finding, .empty, .redirect { padding: 11px; border: 1px solid #303342; border-radius: 9px; }
+.finding + .finding, .redirect + .redirect { margin-top: 7px; }
+.finding-title { display: flex; justify-content: space-between; gap: 12px; margin: 0 0 3px; font-weight: 700; }
+.points { color: #f0c77e; white-space: nowrap; }
+.finding-detail { margin: 0; color: #aeb3c3; font-size: 12px; }
+.empty { color: #aeb3c3; }
+.redirect { overflow-wrap: anywhere; color: #c5c9d6; }
+.note { margin: 12px 0 0; }

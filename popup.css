@@ -1,0 +1,62 @@
+* { box-sizing: border-box; }
+body {
+  width: 370px;
+  margin: 0;
+  color: #eef0f7;
+  background: #10121a;
+  font: 13px/1.5 Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+.panel { padding: 20px; }
+.topbar { display: flex; align-items: center; gap: 11px; margin-bottom: 19px; }
+.brand-mark {
+  display: grid; width: 38px; height: 38px; place-items: center; border-radius: 12px;
+  background: linear-gradient(145deg, #75e0bd, #33a68a); color: #10251f; font-size: 21px; font-weight: 850;
+}
+.eyebrow { margin: 0; color: #85899c; font-size: 9px; font-weight: 750; letter-spacing: 1.15px; }
+h1 { margin: 1px 0 0; font-size: 17px; letter-spacing: -.3px; }
+.live { margin-left: auto; color: #8edbc3; font-size: 9px; font-weight: 750; letter-spacing: .55px; }
+.live i { display: inline-block; width: 6px; height: 6px; margin: 0 5px 1px 0; border-radius: 50%; background: #62d5ad; box-shadow: 0 0 8px #62d5ad99; }
+.status-card { padding: 16px; border: 1px solid #292d3b; border-radius: 14px; background: linear-gradient(140deg, #1c202b, #171a24); }
+.status-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+h2 { max-width: 235px; margin: 4px 0 0; overflow-wrap: anywhere; font-size: 15px; }
+.score-ring { display: grid; width: 43px; height: 43px; flex: 0 0 43px; place-items: center; border: 2px solid #4bc49b; border-radius: 50%; color: #86e2c2; font-size: 15px; font-weight: 750; }
+.score-ring.medium { border-color: #e7ae56; color: #f0c77e; }
+.score-ring.high { border-color: #ed6b78; color: #ff9aa3; }
+.status-message { margin: 12px 0 10px; color: #b7bbca; font-size: 12px; }
+.meter { height: 5px; overflow: hidden; border-radius: 8px; background: #303342; }
+.meter span { display: block; width: 0; height: 100%; border-radius: inherit; background: #55cba4; transition: width .3s ease; }
+.meter span.medium { background: #e7ae56; }
+.meter span.high { background: #ed6b78; }
+.meter-labels { display: flex; justify-content: space-between; margin-top: 6px; color: #75798a; font-size: 8px; font-weight: 700; letter-spacing: .65px; }
+.section { margin-top: 19px; }
+.section-heading { display: flex; align-items: center; justify-content: space-between; margin-bottom: 9px; }
+h3 { margin: 0; font-size: 12px; font-weight: 700; }
+.count { display: grid; min-width: 20px; height: 20px; place-items: center; border-radius: 7px; background: #252a36; color: #b7bdcd; font-size: 10px; }
+.finding, .empty, .redirect-item { padding: 10px 11px; border: 1px solid #292d3b; border-radius: 10px; background: #191c26; }
+.finding + .finding, .redirect-item + .redirect-item { margin-top: 6px; }
+.finding-title { margin: 0 0 2px; color: #e8eaf2; font-size: 11px; font-weight: 700; }
+.finding-detail { margin: 0; color: #969bad; font-size: 10px; line-height: 1.45; }
+.empty { color: #9da2b2; font-size: 11px; }
+.redirect-section { margin-top: 17px; }
+.muted { color: #83889a; font-size: 10px; }
+.redirect-item { display: flex; align-items: center; gap: 8px; color: #b9bdcc; font-size: 10px; overflow-wrap: anywhere; }
+.arrow { flex: 0 0 auto; color: #e6ac58; }
+.actions { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; margin-top: 12px; }
+.actions button, .text-button {
+  border: 1px solid #34394a; border-radius: 8px; padding: 8px 9px;
+  background: #1b202b; color: #d7dbea; font: 600 10px system-ui; cursor: pointer;
+}
+.actions button:first-child { grid-column: 1 / -1; }
+.actions button:disabled { opacity: .5; cursor: default; }
+.muted { color: #9297a8; font-size: 10px; }
+#action-message { min-height: 0; margin: 4px 0 0; }
+.finding-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+.finding-points { flex: 0 0 auto; color: #f0c77e; font-size: 10px; font-weight: 750; }
+.history-item { padding: 8px 10px; border: 1px solid #292d3b; border-radius: 9px; background: #191c26; }
+.history-item + .history-item { margin-top: 6px; }
+.history-item strong { display: block; color: #dfe2ec; font-size: 10px; overflow-wrap: anywhere; }
+.history-item span { color: #9297a8; font-size: 9px; }
+.history-actions { display: flex; gap: 5px; }
+.text-button { padding: 4px 8px; }
+footer { display: flex; flex-direction: column; gap: 4px; margin-top: 19px; color: #9297a8; font-size: 9px; }
+.version { color: #626779; font-size: 8px; font-weight: 700; letter-spacing: .8px; }

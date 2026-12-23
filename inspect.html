@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Inspect link · PhishGuard</title>
+    <link rel="stylesheet" href="inspect.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <p class="eyebrow">LOCAL LINK REVIEW</p>
+        <h1>Inspect link</h1>
+      </header>
+      <section class="card">
+        <h2>Destination</h2>
+        <p id="destination" class="url">Reading link…</p>
+        <p id="hostname" class="muted"></p>
+      </section>
+      <section class="card">
+        <h2>Detection signals <span id="score"></span></h2>
+        <div id="findings"></div>
+      </section>
+      <section class="card">
+        <h2>Nested redirect parameters</h2>
+        <div id="redirects"></div>
+        <p class="note">These destinations were parsed locally from URL parameters. PhishGuard did not visit or fetch the link.</p>
+      </section>
+    </main>
+    <script src="detector.js"></script>
+    <script src="link-inspector.js"></script>
+  </body>
+</html>

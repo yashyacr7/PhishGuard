@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Detection history · PhishGuard</title>
+    <link rel="stylesheet" href="inspect.css">
+    <link rel="stylesheet" href="history.css">
+  </head>
+  <body>
+    <main>
+      <header class="history-header">
+        <div>
+          <p class="eyebrow">LOCAL ANALYST LOG</p>
+          <h1>High-risk detection history</h1>
+        </div>
+        <button id="clear-history" type="button">Clear history</button>
+      </header>
+      <p id="status" class="muted" aria-live="polite">Loading saved detections…</p>
+      <section id="history" aria-live="polite"></section>
+    </main>
+    <script src="history.js"></script>
+  </body>
+</html>
