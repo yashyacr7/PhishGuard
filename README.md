@@ -77,12 +77,6 @@ Score levels: **low** below 30, **medium** from 30 to 59, and **high** at 60 or 
 
 The manifest requests `tabs`, `webNavigation`, `storage`, `contextMenus`, and `clipboardWrite` permissions, plus host access to HTTP(S) pages. Browser permission prompts are expected.
 
-## Publish the source on GitHub
-
-PhishGuard is a browser extension, not a website or server. GitHub can host the source code and run its tests, but it does not install or publish the extension to users automatically. To publish this project:
-
-For Chrome Web Store distribution, follow the store's submission process separately; uploading this repository or its ZIP to GitHub does not publish it to the store.
-
 ## Development and tests
 
 Requires Node.js 18 or newer. No third-party npm packages are required. The GitHub Actions workflow runs the tests on Node.js 20.
