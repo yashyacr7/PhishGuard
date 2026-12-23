@@ -81,21 +81,6 @@ The manifest requests `tabs`, `webNavigation`, `storage`, `contextMenus`, and `c
 
 PhishGuard is a browser extension, not a website or server. GitHub can host the source code and run its tests, but it does not install or publish the extension to users automatically. To publish this project:
 
-1. Create an empty repository on GitHub. Do not initialize it with a README, license, or `.gitignore` because those files are already in this project.
-2. From this project directory, initialize Git and push the source:
-
-   ```sh
-   git init
-   git add .
-   git commit -m "Initial PhishGuard release"
-   git branch -M main
-   git remote add origin https://github.com/<YOUR-USERNAME>/PhishGuard.git
-   git push -u origin main
-   ```
-
-3. GitHub Actions runs `npm test` on pushes and pull requests using Node.js 20. Check the **Actions** tab to confirm the workflow passes.
-4. To share an installable source bundle, attach the project ZIP to a GitHub Release. Users can also download the repository source archive, extract it, and follow the local installation steps above.
-
 For Chrome Web Store distribution, follow the store's submission process separately; uploading this repository or its ZIP to GitHub does not publish it to the store.
 
 ## Development and tests
